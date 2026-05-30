@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzeria Don Node</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/css/estilos.css">
+    
+</head>
+
+<body>
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+            <span class="navbar-brand">Pizzeria Don Node</span>
+        </div>
+    </nav>
+    <div class="container mt-4">
+        <h1>Haz tu pedido</h1>
+        <form action="/pedidos" method="post">
+
+            <div class="mb-3">
+                <label class="form-label">Nombre del cliente</label>
+                <input type="text" name="nombre" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Tamaño de la pizza</label><br>
+                <input type="radio" name="tamano" value="Chica" required>Chica ($3.990)<br>
+                <input type="radio" name="tamano" value="Mediana" required>Mediana ($5.990)<br>
+                <input type="radio" name="tamano" value="Grande" required>Grande ($8.490)<br><br>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Ingredientes (minimo 1)</label><br>
+                <input type="checkbox" name="jamon" value="Si">jamon<br>
+                <input type="checkbox" name="quesoExtra" value="Si">Queso Extra<br>
+                <input type="checkbox" name="champinones" value="Si">Champiñones<br>
+                <input type="checkbox" name="aceitunas" value="Si">Aceitunas<br>
+                <input type="checkbox" name="cebolla" value="Si">Cebolla<br>
+                <input type="checkbox" name="pimenton" value="Si">Pimenton<br>
+                <input type="checkbox" name="tocino" value="Si">Tocino<br><br>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Cantidad de pizzas</label>
+                <input type="number" name="cantidad" class="form-control" min="1" value="1" required>
+            </div>
+
+            <button type="submit" class="btn btn-danger">Registrar pedido</button>
+        </form>
+
+        <br>
+        <a href="/pedidos/lista">Ver lista de pedidos →</a>
+    </div>
+</body>
+
+</html>
